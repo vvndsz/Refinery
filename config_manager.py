@@ -1,9 +1,9 @@
-"""Configuration manager for PromptOpt — reads/writes settings to a local JSON file."""
+"""Configuration manager for Refinery — reads/writes settings to a local JSON file."""
 
 import json
 from pathlib import Path
 
-CONFIG_DIR = Path.home() / ".promptopt"
+CONFIG_DIR = Path.home() / ".refinery"
 CONFIG_FILE = CONFIG_DIR / "config.json"
 
 DEFAULT_CONFIG = {
