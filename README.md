@@ -96,6 +96,4 @@ Sets the default Ollama model and server URL. Configuration is stored in `~/.ref
 - [pyperclip](https://pypi.org/project/pyperclip/) — Cross-platform clipboard access
 - [requests](https://pypi.org/project/requests/) — HTTP client for Ollama health checks
 
-## License
 
-MIT
